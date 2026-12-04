@@ -22,6 +22,8 @@ modules:
       copr:
         - ilyaz/LACT
     install:
+      exclude:
+        - gnome-software-rpm-ostree
       packages:
         - lact
         - gparted
@@ -30,10 +32,10 @@ modules:
         - amule
     remove:
       packages:
-        # example: removing firefox (in favor of the flatpak)
-        # "firefox" is the main package, "firefox-langpacks" is a dependency
+        - gnome-software-rpm-ostree
+        - gnome-software
         - firefox
-        - firefox-langpacks # also remove firefox dependency (not required for all packages, this is a special case)
+        - firefox-langpacks
 
   - type: gnome-extensions
     install:
