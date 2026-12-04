@@ -12,6 +12,8 @@ image-version: 45 # You can pin to a specific version of Fedora as well
 # module configuration, executed in order
 # you can include multiple instances of the same module
 modules:
+  - from-file: base/common.yml
+  - from-file: base/silverblue.yml
   - type: files
     files:
       - source: system
@@ -22,8 +24,6 @@ modules:
       copr:
         - ilyaz/LACT
     install:
-      exclude:
-        - gnome-software-rpm-ostree
       packages:
         - lact
         - gparted
@@ -32,7 +32,6 @@ modules:
         - amule
     remove:
       packages:
-        - gnome-software-rpm-ostree
         - gnome-software
         - firefox
         - firefox-langpacks
