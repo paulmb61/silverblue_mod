@@ -14,6 +14,11 @@ image-version: 45 # You can pin to a specific version of Fedora as well
 modules:
   - from-file: base/common.yml
   - from-file: base/silverblue.yml
+  - type: os-release
+    properties:
+      PRETTY_NAME: BlueBuild OS - Silverblue (FROM Fedora Silverblue)
+  - from-file: base/post-build.yml
+  
   - type: files
     files:
       - source: system
