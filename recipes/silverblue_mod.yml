@@ -17,6 +17,7 @@ modules:
   - type: os-release
     properties:
       PRETTY_NAME: BlueBuild OS - Silverblue (FROM Fedora Silverblue)
+  - from-file: base/post-build.yml
   
   - type: files
     files:
